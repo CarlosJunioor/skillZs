@@ -1,8 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "crons": [
-    { "path": "/api/cron/ingest", "schedule": "0 6 * * 0" },
-    { "path": "/api/cron/generate-avatars", "schedule": "0 5 * * *" },
-    { "path": "/api/cron/ingest-activity", "schedule": "0 8 * * *" }
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/.*", "status": 404, "dest": "/404.html" }
   ]
 }
